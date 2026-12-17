@@ -26,6 +26,16 @@
 
 ![図3 論理検証用サブモジュール logic/ と値・関数の対応](docs/images/logic_map.png)
 
+## 基板の烙印文字
+
+基板表面の型番には [PenchantManufacture](branding/PenchantManufacture/) の字形を使います。試作範囲は未確定です。[7V54の単色SVG](branding/silkscreen/7V54.svg) は系列名だけの字形見本です。
+
+```sh
+git submodule update --init -- branding/PenchantManufacture
+```
+
+KiCadの基板エディターでSVGをグラフィックとして `F.SilkS` に取り込み、原寸で字間、1番ピン表示、電源表示との間隔を確認します。紋章は意匠が決まるまで予約欄を残します。
+
 ## 系列の関係
 
 本リポジトリは5値系の仕様と設計を管理します。他系列の仕様は [3値系](https://github.com/radiann-kswg/7V3400SeriesDIPComponent) と [4値系](https://github.com/radiann-kswg/7V4400SeriesDIPComponent) の各リポジトリを参照してください。既存の自作CPUとの共存は目的としません。
@@ -43,4 +53,5 @@
 | 設計データ（KiCad、ガーバー、BOM） | [MIT](LICENSE) |
 | 文書（仕様、データシート） | [CC BY 4.0](LICENSE-DOCS.md) |
 | 会話設定（[SOUL.md](SOUL.md)） | [CC BY-NC 4.0](ROLEPLAY-LICENSE.md) |
-| 烙印（ロゴ・刻印デザイン） | [CC BY-NC](LICENSE-BRANDING.md)（版は公開前に確定） |
+| PenchantManufactureの字形・組版したSVG | [CC BY 4.0・出典と変更内容](LICENSE-BRANDING.md) |
+| 独自の紋章・ロゴ | [CC BY-NC](LICENSE-BRANDING.md)（版は公開前に確定） |
