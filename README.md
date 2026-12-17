@@ -34,4 +34,5 @@
 |---|---|
 | 設計データ（KiCad、ガーバー、BOM） | [MIT](LICENSE) |
 | 文書（仕様、データシート） | [CC BY 4.0](LICENSE-DOCS.md) |
+| 会話設定（[SOUL.md](SOUL.md)） | [CC BY-NC 4.0](ROLEPLAY-LICENSE.md) |
 | 烙印（ロゴ・刻印デザイン） | [CC BY-NC](LICENSE-BRANDING.md)（版は公開前に確定） |
