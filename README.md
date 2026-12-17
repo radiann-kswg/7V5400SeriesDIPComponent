@@ -20,6 +20,12 @@
 
 詳細は [docs/SPEC.md](docs/SPEC.md) を参照してください。
 
+## 論理の定義と検証
+
+論理の定義は、サブモジュール `logic/`（[quint-logic](https://github.com/radiann-kswg/quint-logic)）を参照します。検証では、公称電圧の低い順に 0〜4 を当てます（平衡5進の記号に2を足した数）。インバータは `not_(x)`、NMINは `nand(a, b)`、NMAXは `nor(a, b)` と照合します。試作範囲とロジック番号は未確定で、真理値表は未作成のため、照合は未実施です。取得は `git submodule update --init logic` です。
+
+![図3 論理検証用サブモジュール logic/ と値・関数の対応](docs/images/logic_map.png)
+
 ## 系列の関係
 
 本リポジトリは5値系の仕様と設計を管理します。他系列の仕様は [3値系](https://github.com/radiann-kswg/7V3400SeriesDIPComponent) と [4値系](https://github.com/radiann-kswg/7V4400SeriesDIPComponent) の各リポジトリを参照してください。既存の自作CPUとの共存は目的としません。
