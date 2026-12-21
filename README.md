@@ -1,5 +1,7 @@
 # 7V5400SeriesDIPComponent
 
+[登録8型番の検証計画](docs/VALIDATION.md) · 試作範囲と端子は未決
+
 ラストラステクニカ・インストゥルメント（LustrousTechnica Instrument）の5値論理IC基板シリーズ `7V54` の設計リポジトリです。7400/4000シリーズのようなロジックICとして使える5値ICを、DIP相当のPCB基板として制作し、設計データをKiCad形式で配布することを目指します。
 
 ## 仕様の要点
