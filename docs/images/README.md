@@ -7,16 +7,18 @@
 | 図1 | [levels.png](levels.png) | 論理レベルと判定しきい値（3 V 刻みの 5 段、6 V＝論理ゼロ、0 V＝−2） | README、SPEC | `docs/SPEC.md` |
 | 図2 | [part_number.png](part_number.png) | 型番の読み方 | SPEC | `docs/SPEC.md` |
 | 図3 | [logic_map.png](logic_map.png) | 論理検証用サブモジュール `logic/`（quint-logic）と値・関数の対応 | README、SPEC | `logic/`、`docs/SPEC.md` |
+| 図4 | [validation.png](validation.png) | 型番別の検証計画（試す電圧、共通の記録、8型番の試験入力と見るところ、進める順番） | VALIDATION | `docs/VALIDATION.md` |
 
 ## 状態と数値の扱い
 
 - 図の数値は原稿のコミット `cd96d46` 時点の仕様案・目標値です。実測値・保証値ではありません。
 - 遅延目標は未確定のため図に載せていません。
+- 図4は検証計画の計画案（`41e4b8a`）を1枚にまとめたものです。ロジック番号の正式割当・初回の試作範囲・合否基準は未決で、試験はまだ行っていません。
 - 図3の `logic/` は quint-logic の `56c2ee3`（0.5.0）時点です。試作範囲とロジック番号は未確定、真理値表との照合は未実施と図中に明記しています。
 - 烙印は場所（点線枠）だけを確保しています。意匠は未決です。
 
 ## 編集元と再出力
 
-- 編集元は Claude Design のキャンバス「7V5400SeriesDIPComponent 図解」の頁「7V54：系列の約束」です。
+- 編集元は Claude Design のキャンバス「7V5400SeriesDIPComponent 図解」の頁「7V54：系列の約束」（図1〜図3）と「7V54：検証計画」（図4）です。
 - PNG は各アートボードを幅 1040 px の 2 倍で撮影し、64 色に減色しています。
 - 仕様の電圧・しきい値・型番体系を変えたときは、キャンバスの該当図を直して PNG を書き出し直し、原稿と図の両方を照合します。
