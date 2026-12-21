@@ -1,4 +1,4 @@
-<a href="https://github.com/radiann-kswg/LustrousTechnica_Instrument"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/LustrousTechnica-Instrument-light.svg"><img src="docs/brand/LustrousTechnica-Instrument.svg" alt="LustrousTechnica Instrument" width="64" align="right"></picture></a>
+<a href="https://github.com/radiann-kswg/LustrousTechnica_Instrument"><picture><source media="(prefers-color-scheme: dark)" srcset="branding/nameplate/LustrousTechnica-Instrument-nameplate-light.svg"><img src="branding/nameplate/LustrousTechnica-Instrument-nameplate.svg" alt="LustrousTechnica Instrument" width="300"></picture></a>
 
 # 7V5400SeriesDIPComponent
 
@@ -50,7 +50,9 @@
 git submodule update --init -- branding/PenchantManufacture
 ```
 
-KiCadの基板エディターでSVGをグラフィックとして `F.SilkS` に取り込み、原寸で字間、1番ピン表示、電源表示との間隔を確認します。紋章は意匠が決まるまで予約欄を残します。
+KiCadの基板エディターでSVGをグラフィックとして `F.SilkS` に取り込み、原寸で字間、1番ピン表示、電源表示との間隔を確認します。烙印は、ラストラステクニカ・インストゥルメントの紋章（[`docs/brand/`](docs/brand/README.md)）と型番を組み合わせます（図5）。紋章の SVG も単色なので、同じ手順で `F.SilkS` に取り込めます。基板上の大きさと位置は基板ごとに決めます（基板にはまだ取り込んでいません）。README の冒頭と資料の表紙には、紋章と社名を並べた[銘板](branding/nameplate/README.md)を使います。
+
+![図5 烙印（紋章と PenchantManufacture の字）](docs/images/brand.png)
 
 ## 系列の関係
 
@@ -70,4 +72,4 @@ KiCadの基板エディターでSVGをグラフィックとして `F.SilkS` に�
 | 文書（仕様、データシート） | [CC BY 4.0](LICENSE-DOCS.md) |
 | 会話設定（[SOUL.md](SOUL.md)） | [CC BY-NC 4.0](ROLEPLAY-LICENSE.md) |
 | PenchantManufactureの字形・組版したSVG | [CC BY 4.0・出典と変更内容](LICENSE-BRANDING.md) |
-| ラストラステクニカ・インストゥルメントの紋章・ロゴ（[`docs/brand/`](docs/brand/README.md)） | [CC BY-NC 4.0](LICENSE-BRANDING.md) |
+| ラストラステクニカ・インストゥルメントの紋章・ロゴ（[`docs/brand/`](docs/brand/README.md)）と銘板（[`branding/nameplate/`](branding/nameplate/README.md)） | [CC BY-NC 4.0](LICENSE-BRANDING.md) |

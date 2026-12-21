@@ -9,5 +9,6 @@
 ラストラステクニカ・インストゥルメントの紋章・ロゴ（[`docs/brand/`](docs/brand/README.md)）は © 2026 RadianN_kswg / ラジアン（柏木主税）で、[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ja)（表示・非営利）で提供します。
 
 - ファイルは [本体リポジトリの正本](https://github.com/radiann-kswg/LustrousTechnica_Instrument/tree/main/brand) の写しです。紋章は MIT と CC BY 4.0 の対象に含みません。
+- [`branding/nameplate/`](branding/nameplate/README.md) の銘板は、紋章と PenchantManufacture の社名（CC BY 4.0）を並べたもので、全体を CC BY-NC 4.0 として扱い、両方の表示を残します。
 - 設計データ（KiCad、ガーバー、BOM）は [LICENSE](LICENSE)（MIT）の対象です。
 - 文書（仕様書、データシート）は [LICENSE-DOCS.md](LICENSE-DOCS.md)（CC BY 4.0）の対象です。
