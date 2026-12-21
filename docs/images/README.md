@@ -5,7 +5,7 @@
 | 図 | ファイル | 内容 | 掲載先 | 原稿 |
 |:---|:---|:---|:---|:---|
 | 図1 | [levels.png](levels.png) | 論理レベルと判定しきい値（3 V 刻みの 5 段、6 V＝論理ゼロ、0 V＝−2） | README、SPEC | `docs/SPEC.md` |
-| 図2 | [part_number.png](part_number.png) | 型番の読み方とロジック番号（番号の決まり、登録済・予約・仮予約・欠番、番号帯）。2026-12-21に番号台帳（`ec2d621`）に合わせて描き直した | SPEC | [番号台帳](../LOGIC_NUMBERS.md) |
+| 図2 | [part_number.png](part_number.png) | 型番の読み方とロジック番号（番号の決まり、登録済・予約・仮予約・欠番、番号帯）。2026-12-21に番号台帳（`ec2d621`）に合わせて描き直した | README、SPEC | [番号台帳](../LOGIC_NUMBERS.md) |
 | 図3 | [logic_map.png](logic_map.png) | 論理検証用サブモジュール `logic/`（quint-logic）と値・関数の対応 | README、SPEC | `logic/`、`docs/SPEC.md` |
 | 図4 | [validation.png](validation.png) | 型番別の検証計画（試す電圧、共通の記録、8型番の試験入力と見るところ、進める順番） | VALIDATION | `docs/VALIDATION.md` |
 

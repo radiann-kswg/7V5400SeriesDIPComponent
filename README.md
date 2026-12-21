@@ -30,6 +30,8 @@
 
 ![図1 論理レベルと判定しきい値（6 V＝論理ゼロ）](docs/images/levels.png)
 
+![図2 型番の読み方とロジック番号（番号の状態と番号帯は番号台帳による）](docs/images/part_number.png)
+
 詳細は [docs/SPEC.md](docs/SPEC.md) を参照してください。
 
 ## 論理の定義と検証
