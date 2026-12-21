@@ -12,7 +12,7 @@
 - 判定しきい値: 1.5V / 4.5V / 7.5V / 10.5V
 - 出力誤差目標: ±0.25V
 - 最小ノイズマージン目標: 約1.25V
-- 型番: `7V54AL04P` / `7V54IS04P` 形式
+- 型番: `7V54AL04P` / `7V54IS04P` 形式。ロジック番号は数字のみとし、[番号台帳](docs/LOGIC_NUMBERS.md)で予約と保留を管理します。
   - `AL`: 純多値方式（ALpha）
   - `IS`: 実用方式（内部二値符号化）
   - `P`: DIP相当基板。DIP本数は型番から省略し、ピン数はデータシートで明示します。
@@ -24,7 +24,7 @@
 
 ## 論理の定義と検証
 
-論理の定義は、サブモジュール `logic/`（[quint-logic](https://github.com/radiann-kswg/quint-logic)）を参照します。検証では、公称電圧の低い順に 0〜4 を当てます（平衡5進の記号に2を足した数）。インバータは `not_(x)`、NMINは `nand(a, b)`、NMAXは `nor(a, b)` と照合します。試作範囲とロジック番号は未確定で、真理値表は未作成のため、照合は未実施です。取得は `git submodule update --init logic` です。
+論理の定義は、サブモジュール `logic/`（[quint-logic](https://github.com/radiann-kswg/quint-logic)）を参照します。検証では、公称電圧の低い順に 0〜4 を当てます（平衡5進の記号に2を足した数）。インバータは `not_(x)`、NMINは `nand(a, b)`、NMAXは `nor(a, b)` と照合します。試作範囲とロジック番号の正式割当は未確定で、真理値表は未作成のため、照合は未実施です。取得は `git submodule update --init logic` です。
 
 ![図3 論理検証用サブモジュール logic/ と値・関数の対応](docs/images/logic_map.png)
 
