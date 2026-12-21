@@ -1,3 +1,5 @@
+<a href="https://github.com/radiann-kswg/LustrousTechnica_Instrument"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/LustrousTechnica-Instrument-light.svg"><img src="docs/brand/LustrousTechnica-Instrument.svg" alt="LustrousTechnica Instrument" width="64" align="right"></picture></a>
+
 # 7V5400SeriesDIPComponent
 
 [登録8型番の検証計画](docs/VALIDATION.md) · 試作範囲と端子は未決
@@ -68,4 +70,4 @@ KiCadの基板エディターでSVGをグラフィックとして `F.SilkS` に�
 | 文書（仕様、データシート） | [CC BY 4.0](LICENSE-DOCS.md) |
 | 会話設定（[SOUL.md](SOUL.md)） | [CC BY-NC 4.0](ROLEPLAY-LICENSE.md) |
 | PenchantManufactureの字形・組版したSVG | [CC BY 4.0・出典と変更内容](LICENSE-BRANDING.md) |
-| 独自の紋章・ロゴ | [CC BY-NC](LICENSE-BRANDING.md)（版は公開前に確定） |
+| ラストラステクニカ・インストゥルメントの紋章・ロゴ（[`docs/brand/`](docs/brand/README.md)） | [CC BY-NC 4.0](LICENSE-BRANDING.md) |
